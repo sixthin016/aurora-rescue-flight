@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: #04101f; overflow: hidden; }
+body { font-family: "Segoe UI", system-ui, sans-serif; color: #eaf6ff; }
+#stage { position: fixed; inset: 0; display: grid; place-items: center;
+  background: radial-gradient(120% 90% at 50% 0%, #0a2a4a 0%, #04101f 70%); }
+#sky { width: min(100vw, 177.78vh); height: min(56.25vw, 100vh); display: block;
+  box-shadow: 0 0 80px rgba(64, 224, 208, .25); cursor: crosshair; touch-action: none; }
+#touchpad { position: fixed; left: 0; right: 0; bottom: 10px; display: none;
+  justify-content: center; gap: 10px; pointer-events: none; }
+#touchpad button { pointer-events: auto; min-width: 58px; height: 48px; border-radius: 12px;
+  border: 1px solid rgba(160, 230, 255, .55); background: rgba(6, 32, 54, .72);
+  color: #dff4ff; font-weight: 700; font-size: 15px; }
+#touchpad button:active { background: rgba(20, 110, 140, .85); }
+@media (pointer: coarse) { #touchpad { display: flex; } }
